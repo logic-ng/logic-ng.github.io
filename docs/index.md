@@ -125,3 +125,8 @@ Tristate result = miniSat.sat();
 ![BooleWorks Logo](assets/graphics/logo-bw-dark.png#only-dark){ align=left width=200 }
 The library is released under the [Apache License](https://www.apache.org/licenses/LICENSE-2.0) and therefore is free to use in any private, educational, or commercial projects. Commercial support is available through the German company [BooleWorks GmbH](http://www.booleworks.com) - the company behind LogicNG. Please contact Christoph Zengler at christoph@logicng.org for further details.
 
+## Funding
+
+LogicNG development is funded by the European Union - NextGenerationEU via the [SofDCar project](https://sofdcar.de/):
+
+![EU Logo](assets/graphics/logo-eu.jpg){ align=left width=200 }

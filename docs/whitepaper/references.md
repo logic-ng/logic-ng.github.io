@@ -9,7 +9,8 @@ BooleWorks' employees published many scientific articles on algorithms for solvi
 - [**New Formal Methods for Automotive Configuration**](https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/57198/dissertation.pdf) (2014) by Christoph Zengler
 - [**SAT-based Analysis,(Re-) Configuration & Optimization in the Context of Automotive Product Documentation**](https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/80732/2018-02-19%20walter%20dissertation.pdf) (2018) by Rouven Walter
 
-The [SofDCar](https://www.sofdcar.de) project is funded by
+The [SofDCar](https://www.sofdcar.de) project is funded by the European Union - NextGenerationEU
 
-![BMWK](../../assets/graphics/whitepaper/bmwk.png){ width=120 }
+![EU Logo](../../assets/graphics/logo-eu.jpg){ width=200 }
+
 
